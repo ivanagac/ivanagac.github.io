@@ -16,3 +16,7 @@ Hoje pesquiso dois temas que andam juntos:
 - **Implementação saudável de IA em ambientes corporativos:** como levar IA para as organizações de um jeito que funcione, que seja confiável e que tenha responsáveis claros.
 
 Este site é onde reúno o que estou estudando e aprendendo sobre esses temas.
+
+## Contato
+
+Para conversar sobre esses temas, escreva para [ivana.gac@gmail.com](mailto:ivana.gac@gmail.com).
