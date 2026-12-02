@@ -1,4 +1,8 @@
-# Dado errado, certeza errada: por que a governança de dados vem antes da IA
+---
+layout: post
+title: "Dado errado, certeza errada: por que a governança de dados vem antes da IA"
+date: 2026-12-01
+---
 
 Um modelo de linguagem não corrige a base que recebe. Ele lê o que está lá e devolve com a mesma fluência, esteja o dado certo ou errado. Quando a base tem erro, a resposta carrega o erro, só que mais rápida, mais bem escrita e mais difícil de questionar.
 
