@@ -6,7 +6,9 @@ permalink: /sobre/
 
 Sou pós-graduanda em Inteligência Artificial e Tecnologias Avançadas e trabalho na área de TI.
 
-Meu contato com IA começou na prática: desde 2020, trabalho com automação usando TensorFlow e PyTorch. Foi construindo essas soluções que passei a me interessar menos pelo que os modelos conseguem fazer e mais por como eles se comportam e pelo que acontece quando entram de verdade no dia a dia de uma empresa.
+Meu contato com IA começou na prática: desde 2020, trabalho com automação usando TensorFlow e PyTorch.
+
+Não me interesso por um modelo em si, e sim por entender como os modelos se comportam. É esse entendimento que permite construir sistemas e ambientes agnósticos de modelo: que não dependem de um modelo específico e nos quais os modelos conseguem prosperar.
 
 Hoje pesquiso dois temas que andam juntos:
 
