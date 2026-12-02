@@ -1,0 +1,28 @@
+# Configurações do site. Depois de mudar este arquivo, o site leva
+# alguns minutos para atualizar.
+
+title: Ivana Cruz
+description: Textos sobre dados, governança e inteligência artificial.
+lang: pt-BR
+
+# Tema visual (um dos temas aceitos pelo GitHub Pages)
+theme: minima
+
+# Endereço dos artigos: ivanagac.github.io/nome-do-artigo/
+permalink: /:title/
+
+# Mostra o começo de cada artigo na página inicial
+show_excerpts: true
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+# Arquivos que não devem virar páginas do site
+exclude:
+  - README.md
+  - LICENSE
+
+# Datas no formato brasileiro (dia/mês/ano)
+minima:
+  date_format: "%d/%m/%Y"
