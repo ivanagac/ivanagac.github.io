@@ -4,6 +4,7 @@
 title: Ivana Cruz
 description: Textos sobre dados, governança e inteligência artificial.
 lang: pt-BR
+timezone: America/Sao_Paulo
 
 # Tema visual (um dos temas aceitos pelo GitHub Pages)
 theme: minima
