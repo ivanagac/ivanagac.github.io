@@ -1,4 +1,8 @@
-# Código barato, revisão cara: por que a IA mudou o gargalo da engenharia de software
+---
+layout: post
+title: "Código barato, revisão cara: por que a IA mudou o gargalo da engenharia de software"
+date: 2026-12-04 10:00:00 -0300
+---
 
 Com assistentes e agentes de IA, escrever código ficou bem mais barato. Ler, entender e responder por esse código continua custando o mesmo, e esse custo recai sobre quem revisa. O gargalo da engenharia saiu da escrita e foi para a revisão.
 

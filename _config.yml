@@ -4,15 +4,20 @@
 title: Ivana Cruz
 description: Textos sobre dados, governança e inteligência artificial.
 lang: pt-BR
+timezone: America/Sao_Paulo
 
-# Tema visual (um dos temas aceitos pelo GitHub Pages)
-theme: minima
+# Frase de apresentação que aparece no topo da página inicial
+apresentacao: >-
+  Pesquiso o comportamento de IAs e como implementá-las de forma saudável
+  nas empresas. Aqui reúno o que estou estudando sobre dados, governança
+  e inteligência artificial.
+
+author:
+  name: Ivana Cruz
+  email: ivana.gac@gmail.com
 
 # Endereço dos artigos: ivanagac.github.io/nome-do-artigo/
 permalink: /:title/
-
-# Mostra o começo de cada artigo na página inicial
-show_excerpts: true
 
 plugins:
   - jekyll-feed
@@ -22,7 +27,3 @@ plugins:
 exclude:
   - README.md
   - LICENSE
-
-# Datas no formato brasileiro (dia/mês/ano)
-minima:
-  date_format: "%d/%m/%Y"

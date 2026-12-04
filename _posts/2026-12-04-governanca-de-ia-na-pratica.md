@@ -1,4 +1,8 @@
-# Governança de IA na prática: do acesso liberado ao processo com dono
+---
+layout: post
+title: "Governança de IA na prática: do acesso liberado ao processo com dono"
+date: 2026-12-04 11:00:00 -0300
+---
 
 Distribuir licenças de uma ferramenta de IA é rápido. Saber quem responde pelo que ela faz, o que ela alcança, quanto custa e quanto decide sozinha leva mais tempo, e é isso que este texto chama de governança de IA.
 
@@ -30,7 +34,7 @@ Antes de automatizar um processo, vale conferir nove fundamentos. Para cada um, 
 
 Os fundamentos não são específicos de IA. São o que qualquer processo precisa para ser automatizado com segurança. A diferença é a velocidade: um processo manual com um fundamento fraco erra devagar, e alguém percebe. O mesmo processo automatizado erra em todos os casos, de uma vez.
 
-O terceiro fundamento, dados, é assunto do texto *Dado errado, certeza errada*.
+O terceiro fundamento, dados, é assunto do texto [*Dado errado, certeza errada*](/governanca-de-dados-na-era-da-ia/).
 
 ## 3. Quatro estágios de maturidade
 
@@ -74,7 +78,7 @@ As práticas que limitam esse alcance são conhecidas da segurança da informaç
 
 O OWASP Top 10 para aplicações com LLM (2025) explica por que o alcance importa tanto. O primeiro risco da lista é a injeção de prompt: uma instrução escondida num e-mail, num arquivo ou numa página que o agente lê pode desviar o comportamento dele. Como não há filtro que elimine esse risco por completo, o que limita o dano é o que o agente consegue fazer depois de desviado. A mesma lista trata disso em outro item, a agência excessiva, que é dar ao agente mais funções, permissões ou autonomia do que a tarefa pede.
 
-Os três incidentes descritos em *Código barato, revisão cara* (Replit, Kiro e OpenAI) têm esse ponto em comum: o agente alcançava mais do que a tarefa exigia.
+Os três incidentes descritos em [*Código barato, revisão cara*](/codigo-barato-revisao-cara/) (Replit, Kiro e OpenAI) têm esse ponto em comum: o agente alcançava mais do que a tarefa exigia.
 
 ## 6. Quanto custa
 
