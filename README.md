@@ -20,5 +20,8 @@ Site pessoal publicado em <https://ivanagac.github.io>.
 
 ## Onde mudar as coisas
 
-- **Nome e descrição do site:** arquivo `_config.yml`.
+- **Nome, descrição e frase de apresentação da página inicial:** arquivo `_config.yml`.
 - **Artigos:** pasta `_posts`.
+- **Página Sobre mim:** arquivo `sobre.md`.
+- **Cores e fontes:** arquivo `assets/css/estilo.css` (as cores ficam no começo do arquivo).
+- **Estrutura das páginas (topo, rodapé, lista de artigos):** pasta `_layouts`.

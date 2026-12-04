@@ -1,0 +1,24 @@
+---
+layout: default
+---
+<section class="abertura">
+  <h1>{{ site.title }}</h1>
+  <p>{{ site.apresentacao }}</p>
+  <a class="botao" href="{{ '/sobre/' | relative_url }}">Sobre mim →</a>
+</section>
+
+<section>
+  <h2 class="secao">Artigos</h2>
+  <ul class="lista">
+    {%- for post in site.posts %}
+    <li>
+      <a class="cartao" href="{{ post.url | relative_url }}">
+        <p class="meta">{% include data.html data=post.date %} · {% include leitura.html texto=post.content %}</p>
+        <h3>{{ post.title }}</h3>
+        <p class="resumo">{{ post.excerpt | strip_html | truncatewords: 45 }}</p>
+        <span class="ler">Ler artigo →</span>
+      </a>
+    </li>
+    {%- endfor %}
+  </ul>
+</section>
