@@ -17,7 +17,7 @@
       <a class="marca" href="{{ '/' | relative_url }}">{{ site.title }}</a>
       <nav>
         <a href="{{ '/' | relative_url }}"{% if page.layout == 'home' or page.layout == 'post' %} class="ativo"{% endif %}>Artigos</a>
-        <a href="{{ '/projetos/' | relative_url }}"{% if page.url == '/projetos/' %} class="ativo"{% endif %}>Projetos</a>
+        <a href="{{ '/projetos/' | relative_url }}"{% if page.url contains '/projetos/' %} class="ativo"{% endif %}>Projetos</a>
         <a href="{{ '/sobre/' | relative_url }}"{% if page.url == '/sobre/' %} class="ativo"{% endif %}>Sobre mim</a>
       </nav>
     </div>
