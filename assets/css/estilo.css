@@ -320,3 +320,17 @@ main.largura { padding-top: 3.5rem; padding-bottom: 4.5rem; }
   .navegacao { flex-direction: column; }
   .navegacao a, .navegacao .direita { max-width: 100%; text-align: left; margin-left: 0; }
 }
+
+/* Menu do topo: nomes nunca quebram ao meio */
+.marca, .topo nav a { white-space: nowrap; }
+
+/* Celular estreito: menu vai para a linha de baixo do nome */
+@media (max-width: 420px) {
+  .topo .largura {
+    flex-wrap: wrap;
+    row-gap: 0.25rem;
+    padding-top: 0.75rem;
+    padding-bottom: 0.6rem;
+  }
+  .topo nav { gap: 1.1rem; }
+}
