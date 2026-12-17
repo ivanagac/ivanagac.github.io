@@ -1,0 +1,15 @@
+---
+layout: default
+---
+<article class="artigo">
+  <header>
+    <p class="meta"><a href="{{ '/manuais/' | relative_url }}">Manuais</a> · {% include data.html data=page.data %} · {% include leitura.html texto=content %}</p>
+    <h1>{{ page.title }}</h1>
+  </header>
+  <div class="texto">
+    {{ content }}
+  </div>
+  <nav class="navegacao">
+    <a href="{{ '/manuais/' | relative_url }}"><span>← Todos os manuais</span>Voltar para a lista</a>
+  </nav>
+</article>
